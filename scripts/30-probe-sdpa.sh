@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-CONDA=${CONDA:-/home/ianbarber/miniforge/bin/conda}
+CONDA=${CONDA:-$(command -v conda)}
 ENV_NAME=${ENV_NAME:-torch-build-gfx1151}
 
 echo "== Baseline =="

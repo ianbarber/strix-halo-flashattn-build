@@ -4,7 +4,7 @@ set -euo pipefail
 # Builds ROCm/aotriton and installs the python package (pyaotriton) into the build env.
 
 ROOT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
-CONDA=${CONDA:-/home/ianbarber/miniforge/bin/conda}
+CONDA=${CONDA:-$(command -v conda)}
 ENV_NAME=${ENV_NAME:-torch-build-gfx1151}
 
 AOTRITON_REPO=${AOTRITON_REPO:-https://github.com/ROCm/aotriton.git}

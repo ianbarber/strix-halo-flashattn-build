@@ -1,0 +1,13 @@
+# local build artifacts
+/build/
+/install/
+/logs/
+/wheels/
+
+# cloned upstream sources
+/src/aotriton/
+/src/pytorch/
+
+# misc
+*.log
+.DS_Store

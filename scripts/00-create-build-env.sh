@@ -4,7 +4,7 @@ set -euo pipefail
 # Creates a dedicated conda env with ROCm SDK headers/libs via python packages.
 # This avoids sudo/system installs.
 
-CONDA=${CONDA:-/home/ianbarber/miniforge/bin/conda}
+CONDA=${CONDA:-$(command -v conda)}
 ENV_NAME=${ENV_NAME:-torch-build-gfx1151}
 INDEX_URL=${INDEX_URL:-https://rocm.nightlies.amd.com/v2/gfx1151/}
 

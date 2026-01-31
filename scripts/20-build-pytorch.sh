@@ -6,7 +6,7 @@ set -euo pipefail
 # if we hit missing deps or a patch mismatch.
 
 ROOT_DIR=$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)
-CONDA=${CONDA:-/home/ianbarber/miniforge/bin/conda}
+CONDA=${CONDA:-$(command -v conda)}
 ENV_NAME=${ENV_NAME:-torch-build-gfx1151}
 
 PYTORCH_REPO=${PYTORCH_REPO:-https://github.com/pytorch/pytorch.git}

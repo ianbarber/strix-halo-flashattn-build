@@ -1,0 +1,9 @@
+diff --git a/third_party/composable_kernel/include/ck/ck.hpp b/third_party/composable_kernel/include/ck/ck.hpp
+index 0000000..0000000 100644
+--- a/third_party/composable_kernel/include/ck/ck.hpp
++++ b/third_party/composable_kernel/include/ck/ck.hpp
+@@
+-// (upstream content)
++// NOTE: This patch is a placeholder.
++// The lhl Strix Halo notes mention adding `defined(__gfx1151__) ||` to a guard in ck.hpp.
++// We'll generate an exact patch after we pin a pytorch commit and locate the exact guard.
